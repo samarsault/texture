@@ -1,34 +1,32 @@
-title: Texture Theme
-author: GitHub User
-email: your-email@domain.com
+title: dhk1349's blog
+author: dhk1349
+email: dhk1349@naver.com
 description: > # this means to ignore newlines until "show_exerpts:"
   Write an awesome description for your new site here. You can edit this
   line in _config.yml. It will appear in your document head meta (for
   Google search results) and in your feed.xml site description.
-show_excerpts: true # set to true to show excerpts on the homepage
-baseurl: /texture
+show_excerpts: false # set to true to show excerpts on the homepage
+remote_theme: thelehhman/texture
 
 # Minima date format
 # refer to http://shopify.github.io/liquid/filters/date/ if you want to customize this
 sass:
   sass_dir: _sass
-
 permalink: /posts/:title/
 texture:
-  title: Adam Denisov
-  tagline: Developer. Designer
+  title: dhk1349's blog
+  tagline: Developer
   date_format: "%b %-d, %Y"
   style: black
   showNav: false
-  showPicker: true
+  showPicker: false
+  analytics_id: "UA-155050801-1"
 
   # generate social links in footer
   social_links:
-    twitter: thelehhman
-    github:  thelehhman
-    linkedIn: in/thelehhman
+    github: dhk1349
+    linkedIn: in/donghoon-han-739a6b18b/
     rss: rss
- 
 
 # If you want to link only specific pages in your header, uncomment
 # this and add the path to the pages in order as they should show up
